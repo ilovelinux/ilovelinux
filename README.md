@@ -25,11 +25,11 @@ I'm Antonio. I love contributing to open-source project and share my knowledge!
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#132076](https://github.com/flutter/flutter/issues/132076#issuecomment-7428589990) in [flutter/flutter](https://github.com/flutter/flutter)
-2. 🗣 Commented on [#575394](https://github.com/NixOS/nixpkgs/pull/575394#issuecomment-6320187828) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-3. 🗣 Commented on [#2076](https://github.com/NixOS/nixos-hardware/issues/2076#issuecomment-6316020240) in [NixOS/nixos-hardware](https://github.com/NixOS/nixos-hardware)
-4. 🗣 Commented on [#2076](https://github.com/NixOS/nixos-hardware/issues/2076#issuecomment-6315055777) in [NixOS/nixos-hardware](https://github.com/NixOS/nixos-hardware)
-5. 🗣 Commented on [#575192](https://github.com/NixOS/nixpkgs/issues/575192#issuecomment-6312420318) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. ❗ Opened issue [#7793](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7793) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+2. ❗ Opened issue [#7792](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7792) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+3. 💪 Opened PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+4. ❗ Opened issue [#7790](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7790) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+5. ❗ Opened issue [#7789](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7789) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
 
 <!--END_SECTION:activity-->
 
