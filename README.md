@@ -25,11 +25,11 @@ I'm Antonio. I love contributing to open-source project and share my knowledge!
 
 <!--START_SECTION:activity-->
 
-1. ❗ Opened issue [#7793](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7793) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-2. ❗ Opened issue [#7792](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7792) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-3. 💪 Opened PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-4. ❗ Opened issue [#7790](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7790) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-5. ❗ Opened issue [#7789](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7789) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+1. 🎉 Merged PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+2. ℹ️ Assigned PR [#16](https://github.com/ilovelinux/ilovelinux/pull/16) in [ilovelinux/ilovelinux](https://github.com/ilovelinux/ilovelinux)
+3. ❗ Opened issue [#7793](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7793) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+4. ❗ Opened issue [#7792](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7792) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+5. 💪 Opened PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
 
 <!--END_SECTION:activity-->
 
