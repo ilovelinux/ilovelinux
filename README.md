@@ -25,11 +25,11 @@ I'm Antonio. I love contributing to open-source project and share my knowledge!
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-2. ℹ️ Assigned PR [#16](https://github.com/ilovelinux/ilovelinux/pull/16) in [ilovelinux/ilovelinux](https://github.com/ilovelinux/ilovelinux)
-3. ❗ Opened issue [#7793](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7793) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-4. ❗ Opened issue [#7792](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7792) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-5. 💪 Opened PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+1. ❗ Opened issue [#107](https://github.com/nix-community/nixos-vscode-server/issues/107) in [nix-community/nixos-vscode-server](https://github.com/nix-community/nixos-vscode-server)
+2. 🎉 Merged PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+3. ℹ️ Assigned PR [#16](https://github.com/ilovelinux/ilovelinux/pull/16) in [ilovelinux/ilovelinux](https://github.com/ilovelinux/ilovelinux)
+4. ❗ Opened issue [#7793](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7793) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
+5. ❗ Opened issue [#7792](https://github.com/datamodel-code-generator/datamodel-code-generator/issues/7792) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
 
 <!--END_SECTION:activity-->
 
