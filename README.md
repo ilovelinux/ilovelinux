@@ -25,11 +25,11 @@ I'm Antonio. I love contributing to open-source project and share my knowledge!
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#315](https://github.com/cjpais/Handy/issues/315#issuecomment-7842783264) in [cjpais/Handy](https://github.com/cjpais/Handy)
-2. 🗣 Commented on [#321899](https://github.com/microsoft/vscode/issues/321899#issuecomment-7457681719) in [microsoft/vscode](https://github.com/microsoft/vscode)
-3. ❗ Opened issue [#107](https://github.com/nix-community/nixos-vscode-server/issues/107) in [nix-community/nixos-vscode-server](https://github.com/nix-community/nixos-vscode-server)
-4. 🎉 Merged PR [#7791](https://github.com/datamodel-code-generator/datamodel-code-generator/pull/7791) in [datamodel-code-generator/datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator)
-5. ℹ️ Assigned PR [#16](https://github.com/ilovelinux/ilovelinux/pull/16) in [ilovelinux/ilovelinux](https://github.com/ilovelinux/ilovelinux)
+1. 🗣 Commented on [#2697](https://github.com/cjpais/Handy/issues/2697#issuecomment-7844141050) in [cjpais/Handy](https://github.com/cjpais/Handy)
+2. 🗣 Commented on [#2706](https://github.com/cjpais/Handy/issues/2706#issuecomment-7843951558) in [cjpais/Handy](https://github.com/cjpais/Handy)
+3. 🗣 Commented on [#315](https://github.com/cjpais/Handy/issues/315#issuecomment-7842783264) in [cjpais/Handy](https://github.com/cjpais/Handy)
+4. 🗣 Commented on [#321899](https://github.com/microsoft/vscode/issues/321899#issuecomment-7457681719) in [microsoft/vscode](https://github.com/microsoft/vscode)
+5. ❗ Opened issue [#107](https://github.com/nix-community/nixos-vscode-server/issues/107) in [nix-community/nixos-vscode-server](https://github.com/nix-community/nixos-vscode-server)
 
 <!--END_SECTION:activity-->
 
