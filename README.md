@@ -49,11 +49,11 @@ If you find my work useful, you can sponsor me on [GitHub Sponsors](https://gith
 
 <!--START_SECTION:activity-->
 
-1. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🗣 Commented on [#136850](https://github.com/python/cpython/pull/136850#issuecomment-8029424293) in [python/cpython](https://github.com/python/cpython)
 2. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 3. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-4. 🗣 Commented on [#606072](https://github.com/NixOS/nixpkgs/pull/606072#issuecomment-7965856151) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-5. 🗣 Commented on [#606072](https://github.com/NixOS/nixpkgs/pull/606072#issuecomment-7964959482) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+4. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+5. 🗣 Commented on [#606072](https://github.com/NixOS/nixpkgs/pull/606072#issuecomment-7965856151) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 
 <!--END_SECTION:activity-->
 
