@@ -8,8 +8,6 @@
 
 <!--START_SECTION:profile-->
 
-**Antonio Spadaro** (*@ilovelinux*) · Software Architect · Python, DevOps & NixOS
-
 Based in Turin, Italy. I design software for a living and spend most of my
 spare time contributing to open source: maintaining projects, reviewing
 contributions, and helping newcomers get started.

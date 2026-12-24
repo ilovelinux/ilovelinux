@@ -21,9 +21,6 @@ jq_run() {
   jq -r "$@" <<<"$profile_json"
 }
 
-name=$(jq_run '.person.name')
-handle=$(jq_run '.person.handle')
-tagline=$(jq_run '.person.tagline')
 location=$(jq_run '.person.location')
 
 links=$(jq_run '
@@ -82,8 +79,6 @@ talks=$(jq_run --argjson now "$now" '
 ')
 
 rendered=$(cat -s <<EOF
-**$name** (*@$handle*) · $tagline
-
 Based in $location. I design software for a living and spend most of my
 spare time contributing to open source: maintaining projects, reviewing
 contributions, and helping newcomers get started.
