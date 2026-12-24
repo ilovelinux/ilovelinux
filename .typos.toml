@@ -1,0 +1,3 @@
+# grammers is a proper name (the Rust Telegram library)
+[default.extend-identifiers]
+grammers = "grammers"

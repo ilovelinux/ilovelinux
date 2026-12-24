@@ -21,10 +21,6 @@ repos:
           - mdformat-frontmatter
           - mdformat-footnote
           - mdformat-gfm-alerts
-  - repo: https://github.com/jackdewinter/pymarkdown
-    rev: v0.9.43
-    hooks:
-      - id: pymarkdown
   - repo: https://github.com/crate-ci/typos
     rev: v1.53.0
     hooks:

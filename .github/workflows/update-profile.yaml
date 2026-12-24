@@ -1,0 +1,38 @@
+name: Update README profile
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - scripts/update_readme.sh
+      - .github/workflows/update-profile.yaml
+  schedule:
+    - cron: "17 4 * * *"
+
+concurrency:
+  group: update-profile-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    name: Update README profile sections from ilovelinux.dev
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update profile sections
+        run: bash scripts/update_readme.sh
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m ":zap: Update README from ilovelinux.dev"
+          git push
