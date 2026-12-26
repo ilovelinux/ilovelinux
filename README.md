@@ -49,9 +49,9 @@ If you find my work useful, you can sponsor me on [GitHub Sponsors](https://gith
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#3817](https://github.com/seerr-team/seerr/pull/3817) in [seerr-team/seerr](https://github.com/seerr-team/seerr)
-2. 🗣 Commented on [#136850](https://github.com/python/cpython/pull/136850#issuecomment-8029424293) in [python/cpython](https://github.com/python/cpython)
-3. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🎉 Merged PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+2. 💪 Opened PR [#3817](https://github.com/seerr-team/seerr/pull/3817) in [seerr-team/seerr](https://github.com/seerr-team/seerr)
+3. 🗣 Commented on [#136850](https://github.com/python/cpython/pull/136850#issuecomment-8029424293) in [python/cpython](https://github.com/python/cpython)
 4. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 5. ℹ️ Labeled PR [#567856](https://github.com/NixOS/nixpkgs/pull/567856) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 
