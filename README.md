@@ -17,7 +17,7 @@ contributions, and helping newcomers get started.
 ## :hammer_and_wrench: What I maintain
 
 - [**datamodel-code-generator**](https://github.com/datamodel-code-generator/datamodel-code-generator): A code generator that turns OpenAPI, JSON Schema, GraphQL, and other schema formats into typed Python models.
-- [**nixpkgs**](https://github.com/NixOS/nixpkgs): `python3Packages.covdefaults`.
+- [**nixpkgs**](https://github.com/NixOS/nixpkgs): `datamodel-code-generator` and `python3Packages.covdefaults`.
 - [**Home Manager**](https://github.com/nix-community/home-manager): `programs.firefoxpwa`.
 - [**grammers-stringsession**](https://codeberg.org/ilovelinux/grammers-stringsession): A Rust crate that exports a Telegram client's gramme.rs session as a portable base64 string.
 
